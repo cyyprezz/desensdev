@@ -510,7 +510,7 @@
             border-top: 1px solid rgba(148, 163, 184, .12);
             z-index: 60;
             padding: 16px 24px;
-            box-shadow: 0 16px 36px rgba(0,0,0,.45);
+            box-shadow: 0 16px 36px rgba(0, 0, 0, .45);
         }
 
         .mobile-nav a {
@@ -716,9 +716,53 @@
         header.scrolled {
             box-shadow: 0 8px 20px rgba(0, 0, 0, .25)
         }
+
         /* Backdrop hinter mobilem Menü */
-        .backdrop { display:none; position:fixed; inset:0; background: rgba(2,6,23,.6); backdrop-filter: blur(2px); z-index:50 }
-        @media (max-width: 900px) { .backdrop.open { display:block } }
+        .backdrop {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(2, 6, 23, .6);
+            backdrop-filter: blur(2px);
+            z-index: 50
+        }
+
+        @media (max-width: 900px) {
+            .backdrop.open {
+                display: block
+            }
+        }
+
+        /* =============================
+   Google Review Section
+============================= */
+
+        .review-card {
+            border: 1px solid rgba(148, 163, 184, .15);
+            border-radius: 18px;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.03);
+        }
+
+        .review-card blockquote {
+            margin: 0 0 12px 0;
+            font-size: 1.05rem;
+            line-height: 1.5;
+        }
+
+        .review-card figcaption {
+            font-size: .95rem;
+            color: #94a3b8;
+        }
+
+        .review-card a {
+            color: #22d3ee;
+            text-decoration: underline;
+        }
+
+        .review-card a:hover {
+            color: #7c3aed;
+        }
     </style>
 </head>
 
@@ -927,6 +971,28 @@
             <div class="card"><a class="btn" href="https://github.com/cyyprezz/firebird-assistent" target="_blank"
                     rel="noreferrer"><i class="fab fa-github"></i> GitHub ansehen</a></div>
         </section>
+
+        <!-- Google Bewertung -->
+        <section id="bewertung" class="container">
+            <h2>Google Bewertung</h2>
+
+            <figure class="review-card">
+                <blockquote>
+                    „Nicklas unterstützt mein Startup HorseDeal bei komplexen Themen in Sachen Business Intelligence und
+                    CRM.
+                    Ich schätze sein enormes technisches Wissen, die transparente und stets offene Kommunikation,
+                    die schnelle Umsetzung des Backlogs und die saubere Dokumentation der Arbeiten.“
+                </blockquote>
+
+                <figcaption>
+                    — Benjamin (HorseDeal) · ★★★★★ ·
+                    <a href="https://share.google/WcFsBnNbdjy2pjITP" target="_blank" rel="noopener">
+                        Auf Google ansehen
+                    </a>
+                </figcaption>
+            </figure>
+        </section>
+
 
         <section id="kontakt" class="container">
             <h2>Projekt anfragen</h2>
