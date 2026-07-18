@@ -48,140 +48,144 @@ permalink: "index.html"
 </script>
 <main>
         <section class="hero container">
-            <div>
-                <h1>Ich baue Software, die Probleme <span
-                        style="background:linear-gradient(90deg,var(--brand),var(--brand-2));-webkit-background-clip:text;background-clip:text;color:transparent">löst</span>
-                    – nicht nur Tickets.</h1>
-                <p>Ich bin <b>Nicklas Desens</b>, Softwareentwickler (Python, <b>Firebird/SQL</b>, ERP‑Integrationen,
-                    Automatisierung &amp; KI/NLP). Ich liefere pragmatische Lösungen, die schnell Mehrwert schaffen –
-                    sauber, nachvollziehbar, robust.</p>
+            <div class="hero-copy">
+                <span class="eyebrow">Softwareentwicklung · Augsburg &amp; Remote</span>
+                <h1>Software, die <span class="gradient-text">Probleme löst.</span>
+                    <span class="hero-line-muted">Nicht nur Tickets.</span></h1>
+                <p class="hero-lead">Ich bin <b>Nicklas Desens</b> und entwickle pragmatische Lösungen mit Python,
+                    Firebird/SQL, Automatisierung und KI – sauber gebaut, verständlich erklärt und auf echten Mehrwert
+                    ausgerichtet.</p>
+                <div class="hero-proof" role="group" aria-label="Verfügbarkeit und Arbeitsweise">
+                    <span><i class="status-dot" aria-hidden="true"></i> Aktuell für neue Projekte verfügbar</span>
+                    <span><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Augsburg · D-A-CH</span>
+                </div>
                 <div class="tags">
                     <span class="tag">Python · FastAPI</span><span class="tag">Firebird · SQL · ERP</span><span
                         class="tag">Automatisierung</span><span class="tag">NLP · OpenAI API</span><span
                         class="tag">React · MUI</span>
                 </div>
-                <div class="actions" style="margin-top:18px">
-                    <a class="btn primary" href="#kontakt">Projekt anfragen</a>
-                    <a class="btn" href="#leistungen">Was ich anbiete</a>
-                    <a class="btn" href="/ueber-mich.html">Über mich</a>
+                <div class="actions hero-actions">
+                    <a class="btn primary" href="#kontakt">Projekt anfragen <i class="fa-solid fa-arrow-right"
+                            aria-hidden="true"></i></a>
+                    <a class="btn" href="#leistungen">Leistungen ansehen</a>
                 </div>
             </div>
-            <div>
-                <div class="card">
-                    <div class="grid cols-2">
-                        <div><b>+ Produktivität</b>
-                            <div class="muted">Automatisierung spart Zeit &amp; Kosten</div>
-                        </div>
-                        <div><b>Saubere Schnittstellen</b>
-                            <div class="muted">APIs, die man gern nutzt</div>
-                        </div>
-                        <div><b>Schnelle Umsetzung</b>
-                            <div class="muted">Prototyp → MVP → Rollout</div>
-                        </div>
-                        <div><b>Qualität</b>
-                            <div class="muted">Tests, Logs &amp; Monitoring</div>
-                        </div>
+            <aside class="hero-panel" aria-label="Vorteile der Zusammenarbeit">
+                <div class="hero-panel-head">
+                    <div>
+                        <span>Was du bekommst</span>
+                        <b>Technik mit klarem Ergebnis</b>
                     </div>
+                    <span class="code-mark" aria-hidden="true">&lt;/&gt;</span>
                 </div>
-            </div>
+                <div class="outcome-grid">
+                    <article><span class="outcome-mark" aria-hidden="true">01</span><h2>Schneller vorankommen</h2>
+                        <p>Von der Idee zum nutzbaren Ergebnis in kurzen, nachvollziehbaren Schritten.</p></article>
+                    <article><span class="outcome-mark" aria-hidden="true">02</span><h2>Saubere Schnittstellen</h2>
+                        <p>APIs und Integrationen, die verständlich bleiben und zuverlässig laufen.</p></article>
+                    <article><span class="outcome-mark" aria-hidden="true">03</span><h2>Weniger Handarbeit</h2>
+                        <p>Automatisierung für wiederkehrende Abläufe, Daten und Dokumente.</p></article>
+                    <article><span class="outcome-mark" aria-hidden="true">04</span><h2>Robuste Basis</h2>
+                        <p>Tests, Logs, Security und Dokumentation dort, wo sie wirklich helfen.</p></article>
+                </div>
+                <div class="hero-panel-foot">
+                    <span>Idee</span><i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    <span>Prototyp</span><i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    <span>Rollout</span>
+                </div>
+            </aside>
         </section>
 
 
 
-        <section id="leistungen" class="container">
-            <h2>Leistungen</h2>
-            <p class="muted">Ich unterstütze dort, wo Impact entsteht – von Datenbank bis Frontend.</p>
-            <div class="grid cols-3" style="margin-top:18px">
-                <div class="card">
+        <section id="leistungen" class="container services-overview">
+            <div class="section-heading">
+                <span class="eyebrow">Was ich umsetze</span>
+                <h2>Technik, die im Alltag funktioniert.</h2>
+                <p class="muted">Von langlebigen Datenbanklösungen bis zu modernen Automatisierungen – mit einem
+                    klaren Fokus auf Nutzen, Wartbarkeit und verständliche Übergabe.</p>
+            </div>
+            <div class="service-grid">
+                <article class="service-card">
+                    <div class="service-icon" aria-hidden="true"><span>DB</span></div>
+                    <span class="service-number">01</span>
                     <div class="pill">Firebird · SQL · ERP</div>
                     <h3>ERP‑Integrationen &amp; Datenbanken</h3>
+                    <p>Bestehende Daten zuverlässig nutzbar machen und gewachsene Systeme stabil weiterentwickeln.</p>
                     <ul class="list">
                         <li>Firebird 2.5/4 – Prozeduren, Optimierung, Migration</li>
                         <li>Datenmodellierung &amp; Performance‑Tuning</li>
                         <li>Abstraktionen für langlebige Systeme</li>
                     </ul>
-                </div>
-                <div class="card">
+                </article>
+                <article class="service-card">
+                    <div class="service-icon" aria-hidden="true"><span>API</span></div>
+                    <span class="service-number">02</span>
                     <div class="pill">Python · Automatisierung</div>
                     <h3>APIs &amp; Automatisierung</h3>
+                    <p>Wiederkehrende Arbeit reduzieren und Systeme über klare Schnittstellen verbinden.</p>
                     <ul class="list">
                         <li>FastAPI, Auth (JWT), Background‑Jobs</li>
                         <li>ETL‑Pipelines, E‑Mail/Beleg‑Parsing</li>
                         <li>Deploy: Vercel, Hetzner u. a.</li>
                     </ul>
-                </div>
-                <div class="card">
+                </article>
+                <article class="service-card">
+                    <div class="service-icon" aria-hidden="true"><span>AI</span></div>
+                    <span class="service-number">03</span>
                     <div class="pill">KI · NLP</div>
                     <h3>Praktische KI‑Lösungen</h3>
+                    <p>KI dort einsetzen, wo sie Prozesse wirklich besser macht – messbar und kontrollierbar.</p>
                     <ul class="list">
                         <li>OpenAI‑API, Embeddings, Suche</li>
                         <li>Ticket‑Klassifikation, Textextraktion</li>
                         <li>PoC → Produktion</li>
                     </ul>
-                </div>
+                </article>
             </div>
         </section>
 
-        <section class="services">
-            <h2>🖥️ Computer- &amp; Technikhilfe</h2>
-            <p>
-                Ich unterstütze Privatpersonen, Studierende und kleine Vereine bei technischen Aufgaben –
-                flexibel, verständlich und direkt online.
-            </p>
+        <section class="container audience-section">
+            <div class="section-heading">
+                <span class="eyebrow">Passend zu deinem Bedarf</span>
+                <h2>Direkte Hilfe oder eine Lösung, die mitwächst.</h2>
+            </div>
+            <div class="audience-grid">
+                <article class="audience-card is-support">
+                    <div class="audience-card-head">
+                        <div class="audience-icon" aria-hidden="true"><span>IT</span></div>
+                        <span>Privat · Studierende · Vereine</span>
+                    </div>
+                    <h3>Computer- &amp; Technikhilfe</h3>
+                    <p>Verständliche Unterstützung bei technischen Aufgaben – flexibel online oder nach Absprache vor
+                        Ort im Raum Augsburg.</p>
+                    <ul class="check-list">
+                        <li>Excel, Datenanalyse und Präsentationen</li>
+                        <li>Computer, Software und Datensicherung</li>
+                        <li>Kleine Webseiten, Skripte und Automatisierungen</li>
+                        <li>Transparente Preise ohne Fachchinesisch</li>
+                    </ul>
+                    <a class="text-link" href="/it-hilfe-augsburg.html">Mehr zur IT-Hilfe <span
+                            aria-hidden="true">→</span></a>
+                </article>
 
-            <h3>Beispiele für Unterstützung:</h3>
-            <ul>
-                <li>Excel, Datenanalyse, etc...</li>
-                <li>Erstellung einfacher Webseiten oder Präsentationen</li>
-                <li>Automatisierungen &amp; Skripte (Python, VBA etc.)</li>
-                <li>Beratung rund um Computer, Software &amp; Datensicherung</li>
-            </ul>
-
-            <h3>Vorteile:</h3>
-            <ul>
-                <li>Flexible Terminvereinbarung</li>
-                <li>Transparente Preise (faire Stundensätze, je nach Aufwand)</li>
-                <li>Unterstützung per Fernwartung oder vor Ort</li>
-                <li>Praxisnah &amp; verständlich – kein Fachchinesisch</li>
-            </ul>
-
-            <p class="cta">
-                📩 <strong>Kontakt:</strong>
-                Anfragen einfach per Mail an
-                <a href="mailto:nicklas@desens.dev">nicklas@desens.dev</a>
-                oder über die Plattform, auf der Sie mich gefunden haben.
-            </p>
-        </section>
-
-        <section class="services webdev">
-            <h2>🌐 Webseiten &amp; Automatisierung für kleine Unternehmen</h2>
-            <p>
-                Ich entwickle moderne, schnelle und wartungsfreundliche Webseiten –
-                individuell für Selbstständige, kleine Unternehmen und Vereine.
-                Dabei liegt der Fokus auf klarer Struktur, Datenschutz, und langfristiger Nutzbarkeit.
-            </p>
-
-            <h3>Leistungen im Überblick:</h3>
-            <ul>
-                <li>Erstellung von Webseiten mit modernen Frameworks (React, Vite, FastAPI)</li>
-                <li>Einbindung von Kontaktformularen, SEO-Optimierung und DSGVO-konformen Analysen</li>
-                <li>Automatisierungen für alltägliche Abläufe – von Formularauswertung bis E-Mail-Prozess</li>
-                <li>Integration externer Systeme (z. B. Datenbanken, APIs, KI-basierte Assistenten)</li>
-            </ul>
-
-            <h3>Technischer Fokus:</h3>
-            <ul>
-                <li>Python, JavaScript, SQL (insbesondere Firebird)</li>
-                <li>Automatisierung &amp; Schnittstellenentwicklung</li>
-                <li>Hosting &amp; Deployment (Vercel, Docker, Cloud)</li>
-            </ul>
-
-            <p class="cta">
-                📩 <strong>Kontakt:</strong>
-                Anfragen einfach per Mail an
-                <a href="mailto:nicklas@desens.dev">nicklas@desens.dev</a>
-                oder über die Plattform, auf der Sie mich gefunden haben.
-            </p>
+                <article class="audience-card is-business">
+                    <div class="audience-card-head">
+                        <div class="audience-icon" aria-hidden="true"><span>WEB</span></div>
+                        <span>Selbstständige · Kleine Unternehmen</span>
+                    </div>
+                    <h3>Webseiten &amp; Automatisierung</h3>
+                    <p>Moderne, schnelle und wartungsfreundliche Lösungen mit klarer Struktur, Datenschutz und
+                        langfristiger Nutzbarkeit.</p>
+                    <ul class="check-list">
+                        <li>Webseiten, Formulare und SEO-Grundlagen</li>
+                        <li>Automatisierte Abläufe und Schnittstellen</li>
+                        <li>Python, JavaScript, SQL und moderne APIs</li>
+                        <li>Hosting und Deployment auf passender Infrastruktur</li>
+                    </ul>
+                    <a class="text-link" href="#kontakt">Vorhaben besprechen <span aria-hidden="true">→</span></a>
+                </article>
+            </div>
         </section>
 
 
@@ -227,7 +231,7 @@ permalink: "index.html"
                     <span class="architecture-label">Lokaler Workflow</span>
                     <div class="architecture-step"><i class="fa-solid fa-terminal" aria-hidden="true"></i><span>Codex</span></div>
                     <i class="fa-solid fa-arrow-down architecture-arrow" aria-hidden="true"></i>
-                    <div class="architecture-step"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i><span>Sicherer MCP-Bridge</span></div>
+                    <div class="architecture-step"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i><span>Sichere MCP-Bridge</span></div>
                     <i class="fa-solid fa-arrow-down architecture-arrow" aria-hidden="true"></i>
                     <div class="architecture-step is-krita"><i class="fa-solid fa-palette" aria-hidden="true"></i><span>Krita</span></div>
                     <p>Keine Cloud-Zwischenablage.<br>Keine beliebige Codeausführung.</p>
@@ -235,11 +239,16 @@ permalink: "index.html"
             </article>
         </section>
 
-        <!-- Google Bewertung -->
-        <section id="bewertung" class="container">
-            <h2>Bewertungen</h2>
-
+        <section id="bewertung" class="container reviews-section">
+            <div class="section-heading">
+                <span class="eyebrow">Stimmen aus Projekten</span>
+                <h2>Zusammenarbeit, die Vertrauen schafft.</h2>
+                <p class="muted">Direkte Kommunikation, saubere Umsetzung und Lösungen, die im Alltag bestehen.</p>
+            </div>
+            <div class="reviews-grid">
             <figure class="review-card">
+                <div class="review-top"><span class="review-stars" role="img" aria-label="5 von 5 Sternen">★★★★★</span>
+                    <i class="fa-solid fa-quote-right" aria-hidden="true"></i></div>
                 <blockquote>
                     „Nicklas unterstützt mein Startup HorseDeal bei komplexen Themen in Sachen Business Intelligence und
                     CRM.
@@ -248,28 +257,30 @@ permalink: "index.html"
                 </blockquote>
 
                 <figcaption>
-                    — Benjamin (HorseDeal) · ★★★★★ ·
+                    <span class="review-avatar" aria-hidden="true">B</span>
+                    <span><b>Benjamin</b><small>HorseDeal · Google Bewertung</small></span>
                     <a href="https://share.google/WcFsBnNbdjy2pjITP" target="_blank" rel="noopener">
-                        Auf Google ansehen
+                        Ansehen <span aria-hidden="true">↗</span>
                     </a>
                 </figcaption>
             </figure>
-
-            <div style="height:12px"></div>
-
             <figure class="review-card">
+                <div class="review-top"><span class="review-stars" role="img" aria-label="5 von 5 Sternen">★★★★★</span>
+                    <i class="fa-solid fa-quote-right" aria-hidden="true"></i></div>
                 <blockquote>
                     „He is an expert in his field. He created the Firebird environment on the server
                     and it works perfect 👍🏻“
                 </blockquote>
 
                 <figcaption>
-                    — worldcarrier (Austria) · ★★★★★ · Fiverr ·
+                    <span class="review-avatar" aria-hidden="true">W</span>
+                    <span><b>worldcarrier</b><small>Austria · Fiverr</small></span>
                     <a href="https://www.fiverr.com/nicklasd?public_mode=true" target="_blank" rel="noopener">
-                        Fiverr-Profil ansehen
+                        Ansehen <span aria-hidden="true">↗</span>
                     </a>
                 </figcaption>
             </figure>
+            </div>
         </section>
 
 
