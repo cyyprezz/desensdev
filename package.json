@@ -1,0 +1,23 @@
+{
+  "name": "desensdev",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "eleventy",
+    "dev": "eleventy --serve",
+    "serve": "npm run build && node scripts/serve.mjs",
+    "test": "npm run build && npm run test:html && npm run test:e2e",
+    "test:html": "html-validate \"_site/**/*.html\"",
+    "test:e2e": "playwright test",
+    "test:e2e:headed": "playwright test --headed"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.2",
+    "@playwright/test": "^1.61.1",
+    "html-validate": "^11.5.6"
+  }
+}

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="de">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ title }}</title>
+  <meta name="author" content="Nicklas Desens">
+  <meta name="theme-color" content="#0f172a">
+{% if description %}
+  <meta name="description" content="{{ description }}">
+{% endif %}
+{% if noindex %}
+  <meta name="robots" content="noindex, follow">
+{% endif %}
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="/favicon.png">
+{% if canonical %}
+  <link rel="canonical" href="{{ canonical }}">
+{% endif %}
+  <meta property="og:title" content="{{ ogTitle or title }}">
+  <meta property="og:description" content="{{ ogDescription or description }}">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{ canonical or 'https://www.desens.dev/' }}">
+  <meta property="og:image" content="https://www.desens.dev/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ ogTitle or title }}">
+  <meta name="twitter:description" content="{{ ogDescription or description }}">
+  <meta name="twitter:image" content="https://www.desens.dev/og-image.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <script async src="https://plausible.io/js/pa-siENOlcSY8QxCfalb8d_C.js"></script>
+  <script>
+    window.plausible = window.plausible || function () {
+      (window.plausible.q = window.plausible.q || []).push(arguments);
+    };
+  </script>
+</head>
+
+<body{% if bodyClass %} class="{{ bodyClass }}"{% endif %}>
+  {% include "partials/header.njk" %}
+{{ content | safe }}
+  {% include "partials/footer.njk" %}
+  <script src="/assets/js/site.js" defer></script>
+</body>
+
+</html>
