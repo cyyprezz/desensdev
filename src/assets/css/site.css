@@ -376,7 +376,7 @@
     color: var(--text);
 }
 
-/* Featured project */
+/* Open-source projects */
 .section-heading {
     max-width: 720px;
     margin-bottom: 24px;
@@ -410,6 +410,11 @@
     content: "";
 }
 
+.project-list {
+    display: grid;
+    gap: 28px;
+}
+
 .project-card {
     position: relative;
     display: grid;
@@ -424,6 +429,14 @@
         radial-gradient(circle at 10% 90%, rgba(124, 58, 237, .16), transparent 34%),
         rgba(14, 23, 42, .72);
     box-shadow: 0 24px 80px rgba(2, 6, 23, .36);
+}
+
+.project-card.is-serverops {
+    border-color: rgba(74, 222, 128, .2);
+    background:
+        radial-gradient(circle at 85% 20%, rgba(74, 222, 128, .1), transparent 28%),
+        radial-gradient(circle at 10% 90%, rgba(34, 211, 238, .12), transparent 34%),
+        rgba(14, 23, 42, .72);
 }
 
 .project-copy h3 {
@@ -548,6 +561,15 @@
 .architecture-step.is-krita {
     border-color: rgba(124, 58, 237, .38);
     background: rgba(124, 58, 237, .13);
+}
+
+.architecture-step.is-server {
+    border-color: rgba(74, 222, 128, .34);
+    background: rgba(74, 222, 128, .1);
+}
+
+.architecture-step.is-server i {
+    color: #86efac;
 }
 
 .architecture-arrow {
