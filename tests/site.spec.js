@@ -105,12 +105,15 @@ test("new-tab links prevent opener access", async ({ page }) => {
   expect(unsafeLinks).toEqual([]);
 });
 
-test("homepage shows only the current public project", async ({ page }) => {
+test("homepage shows the current public projects", async ({ page }) => {
   await page.goto("/", { waitUntil: "domcontentloaded" });
 
-  await expect(page.locator("#projekte h2")).toHaveText("Krita Codex MCP");
+  await expect(page.locator("#projekte h2")).toHaveText("Werkzeuge für echte Arbeit.");
+  await expect(page.locator("#projekte .project-card")).toHaveCount(2);
   await expect(page.locator('a[href="https://github.com/cyyprezz/krita-codex-mcp"]')).toBeVisible();
   await expect(page.locator('a[href="https://github.com/cyyprezz/krita-codex-mcp/releases/tag/v0.2.0"]')).toBeVisible();
+  await expect(page.locator('a[href="https://github.com/cyyprezz/codex-serverops-mcp"]')).toBeVisible();
+  await expect(page.locator('a[href="https://github.com/cyyprezz/codex-serverops-mcp/releases/tag/v0.1.0"]')).toBeVisible();
   await expect(page.getByText("Dokumenten-Extraktion", { exact: true })).toHaveCount(0);
   await expect(page.getByText("Firebird-Assistent", { exact: true })).toHaveCount(0);
 });
